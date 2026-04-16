@@ -1,0 +1,148 @@
+<html>
+<head>
+      <meta charset="UTF-8">
+      <title>kabilan.calculator</title>
+</head>
+<body>
+      <style>
+     body{
+         display:flex;
+         align-items:center;
+         justify-content:center;
+           background-color:#aab5ff98;
+           margin:0;
+           padding:0;
+     }   
+     .g{
+           background-color:black;
+           margin:5px;
+           border-radius:12px;
+           overflow:hidden;
+           height:400px;
+           align-items:center;
+           width:300px;
+           
+           
+     }    
+     #display{
+           background-color:white;
+           color:blue;
+           text-align:right;
+           border:none;
+           border-radius:12px;
+           padding:20px 20px;
+           font-size:30px;
+           width:300px;
+           curser:pounter;
+     }
+     .b{
+           width:67px;
+           height:60px;
+           background-color:white;
+           border:none;
+           margin:2px;
+           font-size:20px;
+           border-radius:5px;
+     }
+     
+     #p{
+           width:300px;
+           height:55px;
+           background-color:orange;
+           border:none;
+           font-size:30px;
+     }
+     .be{
+          width:67px;
+           height:60px;
+           background-color:white;
+           border:none;
+           margin:2px;
+           color:green;
+           border-radius:5px; 
+           font-size:20px;
+     }
+     button{
+           margin:5px;
+     }
+      </style>
+      <div class="g">
+           <input type="text"placeholder="0"id="display"> 
+      
+      <div>
+            <button class="b"onclick="ac()">AC</button>
+             <button class="b"onclick="scree('0')">0</button>
+           <button class="b"onclick="scree('.')">.</button>  
+             <button class="be"onclick="scree('/')">/</button>
+            
+            
+            
+      </div>
+       <div>
+            <button class="b"onclick="scree('1')">1</button>
+             <button class="b"onclick="scree('2')">2</button>
+           <button class="b"onclick="scree('3')">3</button>  
+             <button class="be"onclick="scree('*')">*</button>
+            
+            
+            
+      </div>
+       <div>
+            <button class="b"onclick="scree('4')">4</button>
+             <button class="b"onclick="scree('5')">5</button>
+           <button class="b"onclick="scree('6')">6</button>  
+             <button class="be"onclick="scree('+')">+</button>
+            
+            
+            
+      </div>
+       <div>
+            <button class="b"onclick="scree('7')">7</button>
+        <button class="b"onclick="scree('8')">8</button>
+               
+           <button class="b"onclick="scree('9')">9</button>  
+             <button class="be"onclick="scree('-')">-</button>
+            
+  <br>          <button id="p"onclick="equal()">=</button>
+            
+      </div>
+      
+      <script>
+            let display = document.getElementById('display');
+            
+            function scree(input){
+                  display.value += input;
+            }
+            function equal(){
+                  display.value=eval(display.value)
+            }
+            function ac(){
+                  display.value ='';
+            }
+      </script>
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      </div>
+</body>
+</html>
